@@ -37,7 +37,7 @@ API Methods
 - [ ] getRefreshInfo1
 - [ ] getSiteAccountMfaQuestionsAndAnswers
 - [ ] getSiteAccounts
-- [ ] getSiteInfo
+- [x] getSiteInfo
 - [ ] getSiteLoginForm
 - [ ] getSiteRefreshInfo
 - [ ] getSuggestedSites
