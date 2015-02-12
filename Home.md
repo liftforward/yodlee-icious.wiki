@@ -8,6 +8,7 @@ TODO
 - [ ] logging and method of setting logger
 - [ ] method of logging json output
 - [ ] better method of configuring api client instances
+- [ ] assertions that provided config is valid
 
 API Methods
 - [ ] Account/Summary/All
@@ -24,6 +25,7 @@ API Methods
 - [ ] getAllSites
 - [ ] getContentServiceInfo1
 - [ ] getContentServicesByContainerType2
+- [x] getItemSummaries
 - [x] getItemSummariesForSite
 - [ ] getItemSummariesWithoutItemData
 - [ ] getItemSummaryForItem1
