@@ -5,7 +5,6 @@ TODO
 - [ ] create common method of involking the api requests
 - [ ] create a common method of passing optional parameters to overwrite defaults
 - [ ] allow for less verbose parameter names in optional hash passed to api methods
-- [ ] 
 - [ ] logging and method of setting logger
 - [ ] method of logging json output
 - [ ] better method of configuring api client instances
@@ -14,18 +13,18 @@ API Methods
 - [ ] Account/Summary/All
 - [ ] activateItemAccount
 - [ ] addItemForContentService1
-- [ ] addSiteAccount1
+- [x] addSiteAccount1
 - [ ] categorizeTransactions
 - [ ] clearUserTransactions
-- [ ] coblogin
+- [x] coblogin
 - [ ] ​deactivateItemAccount
-- [ ] executeUserSearchRequest​
+- [x] executeUserSearchRequest​
 - [ ] getAllContentServices
-- [ ] getAllSiteAccounts
+- [x] getAllSiteAccounts
 - [ ] getAllSites
 - [ ] getContentServiceInfo1
 - [ ] getContentServicesByContainerType2
-- [ ] getItemSummariesForSite
+- [x] getItemSummariesForSite
 - [ ] getItemSummariesWithoutItemData
 - [ ] getItemSummaryForItem1
 - [ ] getLoginFormForContentService
@@ -45,7 +44,7 @@ API Methods
 - [ ] getUserTransactionCategories
 - [ ] getUserTransactions
 - [ ] isItemRefreshing
-- [ ] login
+- [x] login
 - [ ] logout
 - [ ] manageUserCategories
 - [ ] putMFARequest
@@ -54,7 +53,7 @@ API Methods
 - [ ] removeItem
 - [ ] removeItemAccount
 - [ ] removeSiteAccount
-- [ ] searchSite
+- [x] searchSite
 - [ ] startRefresh7
 - [ ] startSiteRefresh
 - [ ] stopRefresh
