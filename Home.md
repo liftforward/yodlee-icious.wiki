@@ -2,13 +2,15 @@ Welcome to the yodlicious wiki!
 
 TODO
 - [ ] need a standard way of reporting errors given that the error response json is inconsistent
-- [ ] create common method of involking the api requests
-- [ ] create a common method of passing optional parameters to overwrite defaults
+- [x] create common method of involking the api requests
+- [x] create a common method of passing optional parameters to overwrite defaults
 - [ ] allow for less verbose parameter names in optional hash passed to api methods
 - [ ] logging and method of setting logger
 - [ ] method of logging json output
 - [ ] better method of configuring api client instances
 - [ ] assertions that provided config is valid
+- [ ] refactor monkey patch for proxy... there must be a better way
+- [ ] cache session and cobranded session tokens to speed up api
 
 API Methods
 - [ ] Account/Summary/All
@@ -39,7 +41,7 @@ API Methods
 - [ ] getSiteAccounts
 - [x] getSiteInfo
 - [ ] getSiteLoginForm
-- [ ] getSiteRefreshInfo
+- [x] getSiteRefreshInfo
 - [ ] getSuggestedSites
 - [ ] getTransactionCategoryTypes
 - [ ] getUserInfo
@@ -47,7 +49,7 @@ API Methods
 - [ ] getUserTransactions
 - [ ] isItemRefreshing
 - [x] login
-- [ ] logout
+- [x] logout
 - [ ] manageUserCategories
 - [ ] putMFARequest
 - [ ] putMFARequestForSite
@@ -60,7 +62,7 @@ API Methods
 - [ ] startSiteRefresh
 - [ ] stopRefresh
 - [ ] stopSiteRefresh
-- [ ] unregister
+- [x] unregister
 - [ ] updateCredentialsForItem1
 - [ ] updateEmail
 - [ ] updateSiteAccountCredentials
