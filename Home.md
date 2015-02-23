@@ -1,18 +1,18 @@
 Welcome to the yodlicious wiki!
 
 TODO
-- [ ] need a standard way of reporting errors given that the error response json is inconsistent
-- [x] create common method of involking the api requests
-- [x] create a common method of passing optional parameters to overwrite defaults
 - [ ] allow for less verbose parameter names in optional hash passed to api methods
-- [ ] logging and method of setting logger
 - [ ] method of logging json output
-- [ ] better method of configuring api client instances
 - [ ] assertions that provided config is valid
 - [ ] refactor monkey patch for proxy... there must be a better way
 - [ ] cache session and cobranded session tokens to speed up api
+- [x] better method of configuring api client instances
+- [x] logging and method of setting logger
+- [x] need a standard way of reporting errors given that the error response json is inconsistent
+- [x] create common method of involking the api requests
+- [x] create a common method of passing optional parameters to overwrite defaults
 
-API Methods
+API Methods to implement
 - [ ] Account/Summary/All
 - [ ] activateItemAccount
 - [ ] addItemForContentService1
