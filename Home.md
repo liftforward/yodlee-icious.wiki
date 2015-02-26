@@ -9,7 +9,7 @@ TODO
 - [ ] provide a method to validate api is working with someone's yodlee account
 - [ ] provide a method to run some tests against the developer API
 - [ ] RDoc all your shit dude
-- [ ] clear user_session_token after unregister_user
+- [x] clear user_session_token after unregister_user
 - [x] better method of configuring api client instances
 - [x] logging and method of setting logger
 - [x] need a standard way of reporting errors given that the error response json is inconsistent
